@@ -33,8 +33,6 @@ public:
             oldest_file->in_memory = false;
             oldest_file->data_ptr = nullptr;
             
-            // Commented out the print statement so it doesn't spam your terminal 15,000 times!
-            // std::cout << "[SWAPPER] Evicted file '" << oldest_file->name << "' to disk.\n";
         }
     }
 
